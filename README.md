@@ -53,7 +53,7 @@ Power (VCC) and GND connections are shown in the circuit diagram.
 1. Install the **Arduino IDE** and add ESP32 board support.
 2. Install the **MPU6050** library (by Electronic Cats / Jeff Rowberg) from the Library Manager.
 3. Wire the circuit as shown above.
-4. Open [`code/leak_detection.ino`](code/leak_detection.ino), select **ESP32 Dev Module** and the correct COM port, then upload.
+4. Open [`code/leak_detection.ino`](code/leak_detection.ino.), select **ESP32 Dev Module** and the correct COM port, then upload.
 5. Open the Serial Monitor at **115200 baud**.
 
 ### Tuning the thresholds
