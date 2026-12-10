@@ -5,7 +5,7 @@ An ESP32-based prototype that detects possible underground pipe leaks **without 
 > Mini Project, B.Tech Electronics and Communication Engineering
 > Cochin University College of Engineering Kuttanad (CUSAT), 2025-2026
 
-![Prototype](images/prototype.jpg)
+![Prototype](Images/prototype.jpg)
 
 ## Why this project?
 
